@@ -1,6 +1,6 @@
 {
- "mu": 0.27935,
- "hfa": 0.25737,
+ "mu": 0.27929,
+ "hfa": 0.25755,
  "teams": {
   "Municipal Liberia": {
    "atk": -0.02579,
@@ -123,12 +123,12 @@
    "gp": 4
   },
   "Escorpiones Belén": {
-   "atk": -0.03131,
-   "dfn": -0.2182,
+   "atk": -0.03784,
+   "dfn": -0.22094,
    "w": 3,
    "d": 2,
-   "l": 10,
-   "gp": 15
+   "l": 11,
+   "gp": 16
   },
   "Saprissa": {
    "atk": 0.08536,
@@ -139,12 +139,12 @@
    "gp": 9
   },
   "Herediano": {
-   "atk": -0.10846,
-   "dfn": 0.05106,
-   "w": 2,
+   "atk": -0.10572,
+   "dfn": 0.05759,
+   "w": 3,
    "d": 2,
    "l": 5,
-   "gp": 9
+   "gp": 10
   },
   "Alajuelense": {
    "atk": 0.09197,
@@ -179,8 +179,8 @@
    "gp": 9
   }
  },
- "last_date": "2026-11-24",
- "updated_from": 45,
+ "last_date": "2026-11-28",
+ "updated_from": 46,
  "espn_team_names": {
   "7234": "Perez Zeledon",
   "20705": "Sporting San Jose",
@@ -194,6 +194,6 @@
   "7239": "Cartaginés"
  },
  "applied_on_last_date": [
-  "401876819"
+  "401876813"
  ]
 }

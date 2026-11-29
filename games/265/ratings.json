@@ -1,14 +1,14 @@
 {
- "mu": 0.26062,
- "hfa": 0.27102,
+ "mu": 0.26129,
+ "hfa": 0.27152,
  "teams": {
   "Coquimbo Unido": {
-   "atk": 0.1545,
-   "dfn": 0.38243,
-   "w": 81,
+   "atk": 0.18079,
+   "dfn": 0.37787,
+   "w": 82,
    "d": 46,
    "l": 66,
-   "gp": 193
+   "gp": 194
   },
   "U. Catolica": {
    "atk": 0.29472,
@@ -91,12 +91,12 @@
    "gp": 211
   },
   "Colo Colo": {
-   "atk": 0.51767,
-   "dfn": 0.22307,
+   "atk": 0.4989,
+   "dfn": 0.19501,
    "w": 116,
-   "d": 56,
+   "d": 57,
    "l": 52,
-   "gp": 224
+   "gp": 225
   },
   "Universidad de Concepcion": {
    "atk": -0.3443,
@@ -187,12 +187,12 @@
    "gp": 30
   },
   "Deportes Limache": {
-   "atk": -0.04304,
-   "dfn": -0.06701,
+   "atk": -0.03848,
+   "dfn": -0.0933,
    "w": 13,
    "d": 8,
-   "l": 25,
-   "gp": 46
+   "l": 26,
+   "gp": 47
   },
   "Concepción": {
    "atk": -0.00154,
@@ -211,12 +211,12 @@
    "gp": 5
   },
   "La Serena": {
-   "atk": 0.02447,
-   "dfn": 0.08628,
+   "atk": 0.05253,
+   "dfn": 0.10505,
    "w": 3,
-   "d": 1,
+   "d": 2,
    "l": 1,
-   "gp": 5
+   "gp": 6
   },
   "Deportes Concepcion": {
    "atk": -0.05368,
@@ -243,8 +243,8 @@
    "gp": 5
   }
  },
- "last_date": "2026-11-22",
- "updated_from": 41,
+ "last_date": "2026-11-28",
+ "updated_from": 43,
  "espn_team_names": {
   "5362": "Universidad de Concepcion",
   "4134": "Huachipato",
@@ -264,8 +264,7 @@
   "885": "Universidad Católica"
  },
  "applied_on_last_date": [
-  "401850693",
-  "401850697",
-  "401850698"
+  "401850705",
+  "401850706"
  ]
 }

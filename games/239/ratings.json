@@ -1,6 +1,6 @@
 {
- "mu": 0.08538,
- "hfa": 0.32699,
+ "mu": 0.08428,
+ "hfa": 0.32445,
  "teams": {
   "Atletico Nacional": {
    "atk": 0.47753,
@@ -91,12 +91,12 @@
    "gp": 283
   },
   "America de Cali": {
-   "atk": 0.20834,
-   "dfn": 0.38923,
+   "atk": 0.18037,
+   "dfn": 0.42726,
    "w": 145,
-   "d": 96,
+   "d": 97,
    "l": 99,
-   "gp": 340
+   "gp": 341
   },
   "Deportivo Cali": {
    "atk": -0.05355,
@@ -139,12 +139,12 @@
    "gp": 265
   },
   "Millonarios": {
-   "atk": 0.21416,
-   "dfn": 0.3639,
+   "atk": 0.17613,
+   "dfn": 0.39187,
    "w": 161,
-   "d": 94,
+   "d": 95,
    "l": 83,
-   "gp": 338
+   "gp": 339
   },
   "Junior": {
    "atk": 0.21018,
@@ -283,8 +283,8 @@
    "gp": 11
   }
  },
- "last_date": "2026-11-27",
- "updated_from": 116,
+ "last_date": "2026-11-28",
+ "updated_from": 117,
  "espn_team_names": {
   "6137": "Atlético Bucaramanga",
   "2690": "Independiente Medellin",
@@ -308,6 +308,6 @@
   "10309": "Jaguares de Córdoba"
  },
  "applied_on_last_date": [
-  "401936055"
+  "401936054"
  ]
 }
