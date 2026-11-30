@@ -1,6 +1,6 @@
 {
- "mu": 0.27486,
- "hfa": 0.20663,
+ "mu": 0.27489,
+ "hfa": 0.2072,
  "teams": {
   "Caracas FC": {
    "atk": -0.09757,
@@ -155,12 +155,12 @@
    "gp": 3
   },
   "Carabobo": {
-   "atk": 0.04027,
-   "dfn": 0.17076,
+   "atk": 0.03358,
+   "dfn": 0.16228,
    "w": 4,
    "d": 5,
-   "l": 0,
-   "gp": 9
+   "l": 1,
+   "gp": 10
   },
   "Academia Puerto Cabello": {
    "atk": -0.03124,
@@ -179,12 +179,12 @@
    "gp": 9
   },
   "Deportivo Táchira": {
-   "atk": 0.23011,
-   "dfn": 0.1139,
-   "w": 8,
+   "atk": 0.23859,
+   "dfn": 0.12059,
+   "w": 9,
    "d": 1,
    "l": 0,
-   "gp": 9
+   "gp": 10
   },
   "Metropolitanos": {
    "atk": 0.04768,
@@ -211,8 +211,8 @@
    "gp": 3
   }
  },
- "last_date": "2026-11-22",
- "updated_from": 45,
+ "last_date": "2026-11-29",
+ "updated_from": 46,
  "espn_team_names": {
   "21850": "Rayo Zuliano",
   "6041": "Monagas SC",
@@ -230,6 +230,6 @@
   "5268": "Trujillanos"
  },
  "applied_on_last_date": [
-  "401930990"
+  "401934195"
  ]
 }

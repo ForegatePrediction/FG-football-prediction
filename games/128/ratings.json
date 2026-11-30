@@ -1,6 +1,6 @@
 {
- "mu": 0.2135,
- "hfa": 0.26879,
+ "mu": 0.21277,
+ "hfa": 0.2664,
  "teams": {
   "Sarmiento Junin": {
    "atk": -0.21063,
@@ -163,12 +163,12 @@
    "gp": 310
   },
   "River Plate": {
-   "atk": 0.1531,
-   "dfn": 0.45153,
-   "w": 169,
+   "atk": 0.1452,
+   "dfn": 0.4874,
+   "w": 170,
    "d": 71,
    "l": 74,
-   "gp": 314
+   "gp": 315
   },
   "Banfield": {
    "atk": -0.13614,
@@ -291,12 +291,12 @@
    "gp": 157
   },
   "Instituto Cordoba": {
-   "atk": 0.14785,
-   "dfn": 0.13273,
+   "atk": 0.11198,
+   "dfn": 0.14063,
    "w": 42,
    "d": 31,
-   "l": 46,
-   "gp": 119
+   "l": 47,
+   "gp": 120
   },
   "Deportivo Riestra": {
    "atk": -0.42437,
@@ -331,8 +331,8 @@
    "gp": 31
   }
  },
- "last_date": "2026-11-26",
- "updated_from": 111,
+ "last_date": "2026-11-29",
+ "updated_from": 112,
  "espn_team_names": {
   "11989": "Central Cordoba de Santiago",
   "8950": "Defensa Y Justicia",
@@ -366,6 +366,6 @@
   "8": "Estudiantes L.P."
  },
  "applied_on_last_date": [
-  "401933757"
+  "401936413"
  ]
 }
