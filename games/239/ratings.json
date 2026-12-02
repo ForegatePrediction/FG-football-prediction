@@ -1,6 +1,6 @@
 {
- "mu": 0.08327,
- "hfa": 0.32285,
+ "mu": 0.08466,
+ "hfa": 0.32839,
  "teams": {
   "Atletico Nacional": {
    "atk": 0.46534,
@@ -99,12 +99,12 @@
    "gp": 341
   },
   "Deportivo Cali": {
-   "atk": -0.05355,
-   "dfn": 0.35417,
+   "atk": -0.05327,
+   "dfn": 0.27113,
    "w": 98,
    "d": 104,
-   "l": 104,
-   "gp": 306
+   "l": 105,
+   "gp": 307
   },
   "Bucaramanga": {
    "atk": -0.03224,
@@ -211,12 +211,12 @@
    "gp": 45
   },
   "Atlético Bucaramanga": {
-   "atk": 0.15659,
-   "dfn": 0.03894,
-   "w": 6,
+   "atk": 0.23963,
+   "dfn": 0.03866,
+   "w": 7,
    "d": 6,
    "l": 3,
-   "gp": 15
+   "gp": 16
   },
   "Boyacá Chicó FC": {
    "atk": -0.14394,
@@ -283,8 +283,8 @@
    "gp": 11
   }
  },
- "last_date": "2026-11-29",
- "updated_from": 119,
+ "last_date": "2026-12-01",
+ "updated_from": 120,
  "espn_team_names": {
   "6137": "Atlético Bucaramanga",
   "2690": "Independiente Medellin",
@@ -308,7 +308,6 @@
   "10309": "Jaguares de Córdoba"
  },
  "applied_on_last_date": [
-  "401936044",
-  "401936045"
+  "401936053"
  ]
 }
