@@ -1,6 +1,6 @@
 {
- "mu": 0.08466,
- "hfa": 0.32839,
+ "mu": 0.08456,
+ "hfa": 0.32779,
  "teams": {
   "Atletico Nacional": {
    "atk": 0.46534,
@@ -11,12 +11,12 @@
    "gp": 344
   },
   "Once Caldas": {
-   "atk": -0.14226,
-   "dfn": 0.27866,
-   "w": 96,
+   "atk": -0.1145,
+   "dfn": 0.2803,
+   "w": 97,
    "d": 102,
    "l": 99,
-   "gp": 297
+   "gp": 298
   },
   "Cucuta": {
    "atk": -0.1445,
@@ -59,12 +59,12 @@
    "gp": 179
   },
   "Independiente Medellin": {
-   "atk": 0.24785,
-   "dfn": 0.19571,
+   "atk": 0.24621,
+   "dfn": 0.16795,
    "w": 132,
    "d": 98,
-   "l": 89,
-   "gp": 319
+   "l": 90,
+   "gp": 320
   },
   "Union Magdalena": {
    "atk": -0.14846,
@@ -91,12 +91,12 @@
    "gp": 283
   },
   "America de Cali": {
-   "atk": 0.18037,
-   "dfn": 0.42726,
+   "atk": 0.14367,
+   "dfn": 0.42266,
    "w": 145,
    "d": 97,
-   "l": 99,
-   "gp": 341
+   "l": 100,
+   "gp": 342
   },
   "Deportivo Cali": {
    "atk": -0.05327,
@@ -139,12 +139,12 @@
    "gp": 265
   },
   "Millonarios": {
-   "atk": 0.17613,
-   "dfn": 0.39187,
-   "w": 161,
+   "atk": 0.18073,
+   "dfn": 0.42857,
+   "w": 162,
    "d": 95,
    "l": 83,
-   "gp": 339
+   "gp": 340
   },
   "Junior": {
    "atk": 0.21018,
@@ -283,8 +283,8 @@
    "gp": 11
   }
  },
- "last_date": "2026-12-01",
- "updated_from": 120,
+ "last_date": "2026-12-02",
+ "updated_from": 122,
  "espn_team_names": {
   "6137": "Atlético Bucaramanga",
   "2690": "Independiente Medellin",
@@ -308,6 +308,7 @@
   "10309": "Jaguares de Córdoba"
  },
  "applied_on_last_date": [
-  "401936053"
+  "401936043",
+  "401936046"
  ]
 }
