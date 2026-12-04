@@ -1,6 +1,6 @@
 {
- "mu": 0.23431,
- "hfa": 0.52772,
+ "mu": 0.23558,
+ "hfa": 0.52871,
  "teams": {
   "Antigua GFC": {
    "atk": 0.34331,
@@ -227,12 +227,12 @@
    "gp": 9
   },
   "UPNFM": {
-   "atk": -0.11223,
-   "dfn": 0.2432,
+   "atk": -0.09733,
+   "dfn": 0.18218,
    "w": 5,
    "d": 2,
-   "l": 2,
-   "gp": 9
+   "l": 3,
+   "gp": 10
   },
   "CD Choloma": {
    "atk": -0.13371,
@@ -275,12 +275,12 @@
    "gp": 9
   },
   "FC Motagua": {
-   "atk": -0.02565,
-   "dfn": 0.24215,
-   "w": 6,
+   "atk": 0.03537,
+   "dfn": 0.22725,
+   "w": 7,
    "d": 0,
    "l": 3,
-   "gp": 9
+   "gp": 10
   },
   "Club Deportivo Olimpia": {
    "atk": 0.15886,
@@ -315,8 +315,8 @@
    "gp": 9
   }
  },
- "last_date": "2026-11-30",
- "updated_from": 54,
+ "last_date": "2026-12-03",
+ "updated_from": 55,
  "espn_team_names": {
   "7243": "Platense",
   "18809": "UPNFM",
@@ -332,6 +332,6 @@
   "7249": "Club Deportivo Marathón"
  },
  "applied_on_last_date": [
-  "401926704"
+  "401937460"
  ]
 }

@@ -1,14 +1,14 @@
 {
- "mu": 0.08456,
- "hfa": 0.32779,
+ "mu": 0.08415,
+ "hfa": 0.32598,
  "teams": {
   "Atletico Nacional": {
-   "atk": 0.46534,
-   "dfn": 0.30154,
+   "atk": 0.43819,
+   "dfn": 0.2992,
    "w": 161,
-   "d": 105,
+   "d": 106,
    "l": 78,
-   "gp": 344
+   "gp": 345
   },
   "Once Caldas": {
    "atk": -0.1145,
@@ -235,12 +235,12 @@
    "gp": 10
   },
   "Independiente Santa Fe": {
-   "atk": 0.13569,
-   "dfn": 0.23313,
+   "atk": 0.13803,
+   "dfn": 0.26028,
    "w": 8,
-   "d": 1,
+   "d": 2,
    "l": 5,
-   "gp": 14
+   "gp": 15
   },
   "Cúcuta Deportivo": {
    "atk": -0.02687,
@@ -283,8 +283,8 @@
    "gp": 11
   }
  },
- "last_date": "2026-12-02",
- "updated_from": 122,
+ "last_date": "2026-12-03",
+ "updated_from": 123,
  "espn_team_names": {
   "6137": "Atlético Bucaramanga",
   "2690": "Independiente Medellin",
@@ -308,7 +308,6 @@
   "10309": "Jaguares de Córdoba"
  },
  "applied_on_last_date": [
-  "401936043",
-  "401936046"
+  "401936042"
  ]
 }

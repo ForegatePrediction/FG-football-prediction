@@ -1,6 +1,6 @@
 {
- "mu": 0.39966,
- "hfa": 0.33943,
+ "mu": 0.39957,
+ "hfa": 0.33867,
  "teams": {
   "Virtus Francavilla": {
    "atk": -0.06294,
@@ -475,12 +475,12 @@
    "gp": 15
   },
   "Sassuolo": {
-   "atk": -0.13475,
-   "dfn": 0.01744,
+   "atk": -0.12868,
+   "dfn": 0.02884,
    "w": 6,
    "d": 0,
-   "l": 7,
-   "gp": 13
+   "l": 8,
+   "gp": 14
   },
   "Spal": {
    "atk": -0.01018,
@@ -539,12 +539,12 @@
    "gp": 20
   },
   "Juventus": {
-   "atk": 0.14539,
-   "dfn": 0.49077,
-   "w": 17,
+   "atk": 0.13399,
+   "dfn": 0.4847,
+   "w": 18,
    "d": 4,
    "l": 3,
-   "gp": 24
+   "gp": 25
   },
   "AS Roma": {
    "atk": -0.01605,
@@ -835,15 +835,17 @@
    "gp": 1
   }
  },
- "last_date": "2026-12-02",
- "updated_from": 2,
+ "last_date": "2026-12-03",
+ "updated_from": 3,
  "espn_team_names": {
   "110": "Inter",
   "3263": "Genoa",
   "2572": "Como",
-  "4050": "Cremonese"
+  "4050": "Cremonese",
+  "111": "Juventus",
+  "3997": "Sassuolo"
  },
  "applied_on_last_date": [
-  "401912495"
+  "401912261"
  ]
 }
