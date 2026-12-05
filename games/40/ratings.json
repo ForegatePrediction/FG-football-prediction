@@ -1,6 +1,6 @@
 {
- "mu": 0.24179,
- "hfa": 0.22528,
+ "mu": 0.2412,
+ "hfa": 0.22386,
  "teams": {
   "Fulham": {
    "atk": 0.44955,
@@ -219,12 +219,12 @@
    "gp": 371
   },
   "Sheffield Utd": {
-   "atk": 0.08697,
-   "dfn": 0.08367,
+   "atk": 0.0657,
+   "dfn": 0.09794,
    "w": 150,
-   "d": 59,
+   "d": 60,
    "l": 89,
-   "gp": 298
+   "gp": 299
   },
   "Middlesbrough": {
    "atk": 0.17621,
@@ -395,12 +395,12 @@
    "gp": 7
   },
   "West Ham": {
-   "atk": 0.231,
-   "dfn": 0.01806,
+   "atk": 0.21673,
+   "dfn": 0.03933,
    "w": 7,
-   "d": 6,
+   "d": 7,
    "l": 5,
-   "gp": 18
+   "gp": 19
   },
   "Cardiff City": {
    "atk": 0.11211,
@@ -475,8 +475,8 @@
    "gp": 11
   }
  },
- "last_date": "2026-11-29",
- "updated_from": 133,
+ "last_date": "2026-12-04",
+ "updated_from": 134,
  "espn_team_names": {
   "333": "Bristol City",
   "395": "Watford",
@@ -504,6 +504,6 @@
   "358": "Bolton Wanderers"
  },
  "applied_on_last_date": [
-  "401880128"
+  "401880116"
  ]
 }

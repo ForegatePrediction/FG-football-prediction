@@ -1,6 +1,6 @@
 {
- "mu": 0.25843,
- "hfa": 0.1745,
+ "mu": 0.25861,
+ "hfa": 0.17369,
  "teams": {
   "Dinamo Moscow": {
    "atk": 0.19387,
@@ -163,12 +163,12 @@
    "gp": 39
   },
   "Krylia Sovetov": {
-   "atk": -0.12326,
-   "dfn": -0.04302,
-   "w": 20,
+   "atk": -0.10045,
+   "dfn": -0.03091,
+   "w": 21,
    "d": 22,
    "l": 34,
-   "gp": 76
+   "gp": 77
   },
   "Zenit": {
    "atk": 0.29822,
@@ -275,12 +275,12 @@
    "gp": 8
   },
   "Dynamo Makhachkala": {
-   "atk": -0.13678,
-   "dfn": -0.07964,
+   "atk": -0.14889,
+   "dfn": -0.10245,
    "w": 1,
    "d": 2,
-   "l": 5,
-   "gp": 8
+   "l": 6,
+   "gp": 9
   },
   "Zenit St Petersburg": {
    "atk": 0.22468,
@@ -315,8 +315,8 @@
    "gp": 7
   }
  },
- "last_date": "2026-11-30",
- "updated_from": 60,
+ "last_date": "2026-12-04",
+ "updated_from": 61,
  "espn_team_names": {
   "18285": "Gazovik Orenburg",
   "11336": "Krasnodar",
@@ -336,6 +336,6 @@
   "3851": "Rubin Kazan"
  },
  "applied_on_last_date": [
-  "401879792"
+  "401879790"
  ]
 }

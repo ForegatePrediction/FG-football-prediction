@@ -1,6 +1,6 @@
 {
- "mu": 0.23558,
- "hfa": 0.52871,
+ "mu": 0.23549,
+ "hfa": 0.52868,
  "teams": {
   "Antigua GFC": {
    "atk": 0.34331,
@@ -243,12 +243,12 @@
    "gp": 9
   },
   "CD Estrella Roja": {
-   "atk": -0.03164,
-   "dfn": 0.09505,
-   "w": 4,
+   "atk": -0.03212,
+   "dfn": 0.09972,
+   "w": 5,
    "d": 1,
    "l": 4,
-   "gp": 9
+   "gp": 10
   },
   "Génesis PN": {
    "atk": -0.04759,
@@ -267,12 +267,12 @@
    "gp": 9
   },
   "Real España": {
-   "atk": 0.00411,
-   "dfn": 0.03157,
+   "atk": -0.00056,
+   "dfn": 0.03205,
    "w": 4,
    "d": 2,
-   "l": 3,
-   "gp": 9
+   "l": 4,
+   "gp": 10
   },
   "FC Motagua": {
    "atk": 0.03537,
@@ -315,8 +315,8 @@
    "gp": 9
   }
  },
- "last_date": "2026-12-03",
- "updated_from": 55,
+ "last_date": "2026-12-04",
+ "updated_from": 56,
  "espn_team_names": {
   "7243": "Platense",
   "18809": "UPNFM",
@@ -332,6 +332,6 @@
   "7249": "Club Deportivo Marathón"
  },
  "applied_on_last_date": [
-  "401937460"
+  "401937473"
  ]
 }
