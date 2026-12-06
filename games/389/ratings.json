@@ -1,6 +1,6 @@
 {
- "mu": 0.26407,
- "hfa": 0.25736,
+ "mu": 0.26322,
+ "hfa": 0.25606,
  "teams": {
   "FC Astana": {
    "atk": 0.42973,
@@ -203,12 +203,12 @@
    "gp": 13
   },
   "CD Guastatoya": {
-   "atk": -0.04211,
-   "dfn": 0.02738,
+   "atk": -0.07344,
+   "dfn": 0.04686,
    "w": 6,
    "d": 3,
-   "l": 5,
-   "gp": 14
+   "l": 6,
+   "gp": 15
   },
   "Aurora FC": {
    "atk": -0.0069,
@@ -243,12 +243,12 @@
    "gp": 13
   },
   "Xelajú MC": {
-   "atk": 0.00626,
-   "dfn": 0.17844,
-   "w": 8,
+   "atk": -0.01322,
+   "dfn": 0.20977,
+   "w": 9,
    "d": 2,
    "l": 5,
-   "gp": 15
+   "gp": 16
   },
   "Deportivo Mixco": {
    "atk": 0.01019,
@@ -259,8 +259,8 @@
    "gp": 14
   }
  },
- "last_date": "2026-12-03",
- "updated_from": 83,
+ "last_date": "2026-12-05",
+ "updated_from": 84,
  "espn_team_names": {
   "7258": "Municipal",
   "7870": "CD Malacateco",
@@ -276,7 +276,6 @@
   "20036": "Deportivo Mixco"
  },
  "applied_on_last_date": [
-  "401937448",
-  "401937449"
+  "401937459"
  ]
 }
