@@ -1,6 +1,6 @@
 {
- "mu": 0.14024,
- "hfa": 0.35272,
+ "mu": 0.14021,
+ "hfa": 0.3527,
  "teams": {
   "All Boys": {
    "atk": -0.46983,
@@ -203,20 +203,20 @@
    "gp": 141
   },
   "Atlanta": {
-   "atk": -0.1263,
-   "dfn": 0.25603,
+   "atk": -0.12665,
+   "dfn": 0.2574,
    "w": 55,
-   "d": 43,
+   "d": 44,
    "l": 50,
-   "gp": 148
+   "gp": 149
   },
   "Deportivo Madryn": {
-   "atk": 0.16039,
-   "dfn": 0.35515,
+   "atk": 0.15902,
+   "dfn": 0.3555,
    "w": 64,
-   "d": 52,
+   "d": 53,
    "l": 37,
-   "gp": 153
+   "gp": 154
   },
   "Chacarita Juniors": {
    "atk": -0.23907,
@@ -459,8 +459,8 @@
    "gp": 7
   }
  },
- "last_date": "2026-12-02",
- "updated_from": 143,
+ "last_date": "2026-12-06",
+ "updated_from": 144,
  "espn_team_names": {
   "10145": "Acassuso",
   "11990": "Mitre (Santiago del Estero)",
@@ -500,7 +500,6 @@
   "10374": "Patronato"
  },
  "applied_on_last_date": [
-  "401937337",
-  "401937355"
+  "401937354"
  ]
 }

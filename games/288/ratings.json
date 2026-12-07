@@ -1,6 +1,6 @@
 {
- "mu": 0.23385,
- "hfa": 0.17367,
+ "mu": 0.2335,
+ "hfa": 0.17272,
  "teams": {
   "Sekhukhune United": {
    "atk": -0.0869,
@@ -211,12 +211,12 @@
    "gp": 11
   },
   "Richards Bay FC": {
-   "atk": -0.00474,
-   "dfn": -0.10369,
+   "atk": -0.01116,
+   "dfn": -0.08939,
    "w": 1,
-   "d": 0,
+   "d": 1,
    "l": 3,
-   "gp": 4
+   "gp": 5
   },
   "Sekhukhune United FC": {
    "atk": -0.02036,
@@ -235,16 +235,16 @@
    "gp": 5
   },
   "TS Galaxy FC": {
-   "atk": -0.12153,
-   "dfn": 0.03511,
+   "atk": -0.13583,
+   "dfn": 0.04153,
    "w": 0,
-   "d": 1,
+   "d": 2,
    "l": 3,
-   "gp": 4
+   "gp": 5
   }
  },
- "last_date": "2026-12-05",
- "updated_from": 36,
+ "last_date": "2026-12-06",
+ "updated_from": 37,
  "espn_team_names": {
   "7085": "Orlando Pirates",
   "22348": "Durban City",
@@ -264,9 +264,6 @@
   "131361": "Siwelele"
  },
  "applied_on_last_date": [
-  "401901995",
-  "401901996",
-  "401901997",
-  "401901999"
+  "401901993"
  ]
 }

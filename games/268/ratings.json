@@ -1,6 +1,6 @@
 {
- "mu": 0.26028,
- "hfa": 0.15188,
+ "mu": 0.25959,
+ "hfa": 0.15073,
  "teams": {
   "Cerro Largo": {
    "atk": -0.28408,
@@ -19,12 +19,12 @@
    "gp": 66
   },
   "Penarol": {
-   "atk": 0.18675,
-   "dfn": 0.4864,
-   "w": 64,
+   "atk": 0.16954,
+   "dfn": 0.51088,
+   "w": 65,
    "d": 25,
    "l": 17,
-   "gp": 106
+   "gp": 107
   },
   "Cerro": {
    "atk": -0.25279,
@@ -195,12 +195,12 @@
    "gp": 9
   },
   "Liverpool": {
-   "atk": 0.02263,
-   "dfn": 0.14556,
+   "atk": -0.00185,
+   "dfn": 0.16277,
    "w": 6,
    "d": 3,
-   "l": 1,
-   "gp": 10
+   "l": 2,
+   "gp": 11
   },
   "Central Español Fútbol Club": {
    "atk": -0.1499,
@@ -219,8 +219,8 @@
    "gp": 10
   }
  },
- "last_date": "2026-12-03",
- "updated_from": 74,
+ "last_date": "2026-12-06",
+ "updated_from": 75,
  "espn_team_names": {
   "9999": "Boston River",
   "6866": "Progreso",
@@ -240,6 +240,6 @@
   "19002": "Montevideo City Torque"
  },
  "applied_on_last_date": [
-  "401936535"
+  "401936534"
  ]
 }

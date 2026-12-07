@@ -1,6 +1,6 @@
 {
- "mu": 0.21277,
- "hfa": 0.2664,
+ "mu": 0.21516,
+ "hfa": 0.27558,
  "teams": {
   "Sarmiento Junin": {
    "atk": -0.21063,
@@ -123,12 +123,12 @@
    "gp": 202
   },
   "Independiente": {
-   "atk": 0.05831,
-   "dfn": 0.28041,
+   "atk": 0.06415,
+   "dfn": 0.14273,
    "w": 119,
    "d": 104,
-   "l": 93,
-   "gp": 316
+   "l": 94,
+   "gp": 317
   },
   "Lanus": {
    "atk": -0.07171,
@@ -163,12 +163,12 @@
    "gp": 310
   },
   "River Plate": {
-   "atk": 0.1452,
-   "dfn": 0.4874,
-   "w": 170,
+   "atk": 0.28288,
+   "dfn": 0.48156,
+   "w": 171,
    "d": 71,
    "l": 74,
-   "gp": 315
+   "gp": 316
   },
   "Banfield": {
    "atk": -0.13614,
@@ -331,8 +331,8 @@
    "gp": 31
   }
  },
- "last_date": "2026-11-29",
- "updated_from": 112,
+ "last_date": "2026-12-06",
+ "updated_from": 113,
  "espn_team_names": {
   "11989": "Central Cordoba de Santiago",
   "8950": "Defensa Y Justicia",
@@ -366,6 +366,6 @@
   "8": "Estudiantes L.P."
  },
  "applied_on_last_date": [
-  "401936413"
+  "401937453"
  ]
 }
