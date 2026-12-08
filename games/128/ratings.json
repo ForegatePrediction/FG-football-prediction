@@ -1,6 +1,6 @@
 {
- "mu": 0.21516,
- "hfa": 0.27558,
+ "mu": 0.21504,
+ "hfa": 0.27722,
  "teams": {
   "Sarmiento Junin": {
    "atk": -0.21063,
@@ -83,12 +83,12 @@
    "gp": 314
   },
   "Rosario Central": {
-   "atk": 0.26999,
-   "dfn": 0.43718,
-   "w": 120,
+   "atk": 0.29465,
+   "dfn": 0.46895,
+   "w": 121,
    "d": 98,
    "l": 99,
-   "gp": 317
+   "gp": 318
   },
   "Defensa Y Justicia": {
    "atk": -0.02213,
@@ -139,12 +139,12 @@
    "gp": 313
   },
   "Boca Juniors": {
-   "atk": 0.27926,
-   "dfn": 0.59689,
+   "atk": 0.24749,
+   "dfn": 0.57223,
    "w": 174,
    "d": 84,
-   "l": 61,
-   "gp": 319
+   "l": 62,
+   "gp": 320
   },
   "Quilmes": {
    "atk": -0.43364,
@@ -331,8 +331,8 @@
    "gp": 31
   }
  },
- "last_date": "2026-12-06",
- "updated_from": 113,
+ "last_date": "2026-12-07",
+ "updated_from": 114,
  "espn_team_names": {
   "11989": "Central Cordoba de Santiago",
   "8950": "Defensa Y Justicia",
@@ -366,6 +366,6 @@
   "8": "Estudiantes L.P."
  },
  "applied_on_last_date": [
-  "401937453"
+  "401937487"
  ]
 }

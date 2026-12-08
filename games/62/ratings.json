@@ -1,6 +1,6 @@
 {
- "mu": 0.18455,
- "hfa": 0.19526,
+ "mu": 0.18368,
+ "hfa": 0.19237,
  "teams": {
   "Ajaccio": {
    "atk": -0.30101,
@@ -347,12 +347,12 @@
    "gp": 14
   },
   "Rodez Aveyron": {
-   "atk": 0.00687,
-   "dfn": -0.03421,
+   "atk": -0.03651,
+   "dfn": -0.02556,
    "w": 3,
    "d": 0,
-   "l": 4,
-   "gp": 7
+   "l": 5,
+   "gp": 8
   },
   "AS Nancy Lorraine": {
    "atk": 0.07926,
@@ -363,12 +363,12 @@
    "gp": 8
   },
   "Stade de Reims": {
-   "atk": 0.03456,
-   "dfn": 0.01799,
-   "w": 2,
+   "atk": 0.02591,
+   "dfn": 0.06137,
+   "w": 3,
    "d": 3,
    "l": 2,
-   "gp": 7
+   "gp": 8
   },
   "Stade Laval": {
    "atk": 0.03005,
@@ -387,8 +387,8 @@
    "gp": 8
   }
  },
- "last_date": "2026-12-05",
- "updated_from": 71,
+ "last_date": "2026-12-07",
+ "updated_from": 72,
  "espn_team_names": {
   "7719": "Rodez Aveyron",
   "3267": "AS Nancy Lorraine",
@@ -410,7 +410,6 @@
   "178": "Saint Etienne"
  },
  "applied_on_last_date": [
-  "401876674",
-  "401876678"
+  "401876675"
  ]
 }
