@@ -1,6 +1,6 @@
 {
  "mu": 0.2335,
- "hfa": 0.17272,
+ "hfa": 0.17468,
  "teams": {
   "Sekhukhune United": {
    "atk": -0.0869,
@@ -179,20 +179,20 @@
    "gp": 4
   },
   "Siwelele": {
-   "atk": -0.17809,
-   "dfn": 0.06384,
-   "w": 9,
+   "atk": -0.14871,
+   "dfn": 0.09336,
+   "w": 10,
    "d": 17,
    "l": 14,
-   "gp": 40
+   "gp": 41
   },
   "Durban City": {
-   "atk": -0.18587,
-   "dfn": 0.20776,
+   "atk": -0.21539,
+   "dfn": 0.17838,
    "w": 12,
    "d": 13,
-   "l": 15,
-   "gp": 40
+   "l": 16,
+   "gp": 41
   },
   "Milford FC": {
    "atk": -0.04442,
@@ -243,8 +243,8 @@
    "gp": 5
   }
  },
- "last_date": "2026-12-06",
- "updated_from": 37,
+ "last_date": "2026-12-08",
+ "updated_from": 38,
  "espn_team_names": {
   "7085": "Orlando Pirates",
   "22348": "Durban City",
@@ -264,6 +264,6 @@
   "131361": "Siwelele"
  },
  "applied_on_last_date": [
-  "401901993"
+  "401901994"
  ]
 }
