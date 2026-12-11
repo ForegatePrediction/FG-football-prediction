@@ -1,6 +1,6 @@
 {
- "mu": 0.24963,
- "hfa": 0.19576,
+ "mu": 0.24932,
+ "hfa": 0.19731,
  "teams": {
   "Bolton": {
    "atk": 0.25421,
@@ -347,12 +347,12 @@
    "gp": 201
   },
   "Sheffield Wednesday": {
-   "atk": 0.13346,
-   "dfn": 0.28018,
+   "atk": 0.09186,
+   "dfn": 0.25696,
    "w": 60,
    "d": 32,
-   "l": 22,
-   "gp": 114
+   "l": 23,
+   "gp": 115
   },
   "Cheltenham": {
    "atk": -0.23601,
@@ -499,12 +499,12 @@
    "gp": 15
   },
   "Leicester": {
-   "atk": 0.03868,
-   "dfn": 0.05621,
-   "w": 7,
+   "atk": 0.0619,
+   "dfn": 0.09781,
+   "w": 8,
    "d": 5,
    "l": 5,
-   "gp": 17
+   "gp": 18
   },
   "Wigan Athletic": {
    "atk": -0.11564,
@@ -563,8 +563,8 @@
    "gp": 12
   }
  },
- "last_date": "2026-12-05",
- "updated_from": 133,
+ "last_date": "2026-12-10",
+ "updated_from": 134,
  "espn_team_names": {
   "3802": "AFC Wimbledon",
   "390": "Milton Keynes Dons",
@@ -592,6 +592,6 @@
   "307": "Plymouth Argyle"
  },
  "applied_on_last_date": [
-  "401880748"
+  "401880702"
  ]
 }

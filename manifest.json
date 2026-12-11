@@ -3,8 +3,8 @@
   "engine": "football",
   "channel": "github",
   "kind": "refresh",
-  "generation": "20261209T223406Z-2c92a0e5fdf0",
-  "created_at": "2026-12-09T22:34:06.592144+00:00",
+  "generation": "20261211T002153Z-3061e8a25bbd",
+  "created_at": "2026-12-11T00:21:53.161336+00:00",
   "code_revision": "3844199f12c5cb6a04416b64d1b030ff47dc93bf",
   "files": {
     "games/103/ratings.json": {
@@ -88,12 +88,12 @@
       "semantic_sha256": "3434c7b4361b26ca0334f098356f4d9de5e74fcae6b6ab43673fc8db0e8d1807"
     },
     "games/136/ratings.json": {
-      "sha256": "f00350f716a799debe30b566daa0f6ba2c23aec045b1208a2472318b68a5e1b4",
-      "bytes": 6373,
+      "sha256": "a0be71e359e6d2120eb0f6510a3da496d757c7a58d2217e9bb7500cfee279f74",
+      "bytes": 6376,
       "teams": 53,
-      "matches": 115,
-      "latest_match": "2026-12-08",
-      "semantic_sha256": "71cf6391aa82fffaa88fdfb1da7b2ebe65cd9d778d4a56a1379e91a2e43587bf"
+      "matches": 120,
+      "latest_match": "2026-12-09",
+      "semantic_sha256": "be8c87352fff0c0e968c1c3d321e1b34bde64e9852236e47021fe4fd69d67806"
     },
     "games/137/ratings.json": {
       "sha256": "3d1013e73d5b2767a83545017889d8b345357838526fce3e1503b7307e3a1ba6",
@@ -108,24 +108,24 @@
       "bytes": 2363
     },
     "games/140/ratings.json": {
-      "sha256": "b6ce281f86ca59e68fffc2647e6d9fffaf3253bd868f94c474e9051b0ec7ddcd",
-      "bytes": 4171,
+      "sha256": "6439b3f0eba80e83f1d3b07cf0db31a60d64432c883b6bdc7927bca6c6c58dd0",
+      "bytes": 4170,
       "teams": 32,
-      "matches": 94,
-      "latest_match": "2026-12-07",
-      "semantic_sha256": "15b6a73f8b818a6e05d81d152d976d0c33185d15335a1d5c0bb080eadf996286"
+      "matches": 95,
+      "latest_match": "2026-12-09",
+      "semantic_sha256": "b51cbf56a2b69b1c4b4d7b9f96e7cea34df14ac7ea3ebe6be0dc8a1dc7fdc6a3"
     },
     "games/141/corners_ratings.json": {
       "sha256": "5f5f885fe6f9355ed77c679d267fdf3780d81fd60d133389cafda3a9d0ccd3c1",
       "bytes": 4050
     },
     "games/141/ratings.json": {
-      "sha256": "cc933bf2fda06039c48690d677ef205e5a4152719bffd691afc4478e9691592f",
-      "bytes": 7408,
+      "sha256": "84fed9f1673cadeca46b44243e6636c8cbca55fef727587ae0fe5738251ba5c2",
+      "bytes": 7423,
       "teams": 61,
-      "matches": 129,
-      "latest_match": "2026-12-07",
-      "semantic_sha256": "def8a2858f44e7c1f66d615cbe2287d757d785c50687ecd3cc009b7bc45aca70"
+      "matches": 132,
+      "latest_match": "2026-12-09",
+      "semantic_sha256": "e1d2fd81dda0df197f9e32146afe3abcb4f2719528c420c55971db8d474f97ff"
     },
     "games/16/ratings.json": {
       "sha256": "c2a9025fd0ed1867a3c4cb16ce913e227336721da9e2b4e2791b0165940a6305",
@@ -136,12 +136,12 @@
       "semantic_sha256": "4123c32af4b34c84d5d1533f8a38221e6323d76c58be6b2e7fcdf4fb5297aabb"
     },
     "games/162/ratings.json": {
-      "sha256": "69da081b46c9d09d5f8e1949c7e8c710cd7230960da14beb261fcca54f0666e9",
-      "bytes": 2968,
+      "sha256": "fc5a7edcbe2328adbd3b64ac52f479fa451ae1e313cffe9603da0209f55db474",
+      "bytes": 2923,
       "teams": 22,
-      "matches": 50,
-      "latest_match": "2026-11-29",
-      "semantic_sha256": "85276634980281a4b853583d8e2e8f04f9254b2f027741774dfeea9c649cf6ab"
+      "matches": 51,
+      "latest_match": "2026-12-10",
+      "semantic_sha256": "2ff5cd998082ba6b4ebda30bd14f4ae0dd366a53d2c00e74c736395608f32c9a"
     },
     "games/164/ratings.json": {
       "sha256": "2eba9566798f69b8129524a613d91a7b3df1d263e006d852d1cf6dd8056d7608",
@@ -252,12 +252,12 @@
       "semantic_sha256": "6cd24e89a0b738bea0dba563fc2b95ab04cde878b8c936ed7557e924ee9d4443"
     },
     "games/239/ratings.json": {
-      "sha256": "1f19fb7474b5acbc2bcaf96f5811e9d61dc86d993dc742c77812bd4aae71ea36",
-      "bytes": 4738,
+      "sha256": "9a29b629f13d9161c59ee7801aa4809d7acffb1d3fa5332abd4b5e3fabba22f1",
+      "bytes": 4751,
       "teams": 35,
-      "matches": 127,
-      "latest_match": "2026-12-07",
-      "semantic_sha256": "8fa267abcddd4bb730ac6a2491f653be08013dc67b6a0d944b96f551c3187a2f"
+      "matches": 131,
+      "latest_match": "2026-12-10",
+      "semantic_sha256": "6fe8361576419553744bc0473cfe5708cc9bfe9eb9f1401da30464437f6bc33b"
     },
     "games/240/ratings.json": {
       "sha256": "dea97aade939d5e3925881e773befa90b43f3d4efe3becf1811a6508b4422264",
@@ -364,12 +364,12 @@
       "semantic_sha256": "bfb4143e603b00e76c785a54defe9971a419e0ae65814e5227f16b552a6fc4b2"
     },
     "games/288/ratings.json": {
-      "sha256": "10a7890237dfcffde480b3fe6bb0bf31e3b9c7d6fcbb2070215f0ab7817ee39f",
-      "bytes": 3963,
+      "sha256": "37b7bd89599ef0dd7d159aec755fbb00583e5d0c434b406023fc21fba8b555e1",
+      "bytes": 3966,
       "teams": 30,
-      "matches": 38,
-      "latest_match": "2026-12-08",
-      "semantic_sha256": "8376ede821e407bcd20a73ce3d003a9fe362d92ae66b8c32740417c84e95d56d"
+      "matches": 39,
+      "latest_match": "2026-12-09",
+      "semantic_sha256": "2507166229432982d5ee3bd5ffb7381f1dda4dd6b7e777597f7350a1ca1624ec"
     },
     "games/292/corners_ratings.json": {
       "sha256": "7bf50fd74b97e2b217fd1d3e176422ff9e0b9e38e876d2bb510dedb8daf8d3ca",
@@ -404,20 +404,20 @@
       "bytes": 1808
     },
     "games/307/ratings.json": {
-      "sha256": "8010244d0cece3c0ad85e3f29f71733b0b1a44aaeb7181ed58424ba8e7c4fe36",
-      "bytes": 3362,
+      "sha256": "2c32685fbad33282d35065158fad8ac5642e42b7ff9402431f1f2893a3244e0c",
+      "bytes": 3394,
       "teams": 25,
-      "matches": 61,
-      "latest_match": "2026-12-07",
-      "semantic_sha256": "797b28b59eabbdf121a2266b20cf5d3a49de7fcaa3d31470d84938b1c898e93c"
+      "matches": 64,
+      "latest_match": "2026-12-10",
+      "semantic_sha256": "95ee6d597604ad9dc16362ff4b0cfb9967d8d2700db928ae8351017a15953a66"
     },
     "games/323/ratings.json": {
-      "sha256": "607fded6a5438bac435dfabd7d1eaf66695614dc21966077492c368e7de978f9",
-      "bytes": 3975,
+      "sha256": "ab0bd01ae78f75cc8b3ac0da61d302f8291fd977d900be018203b52ebe73e149",
+      "bytes": 3976,
       "teams": 31,
-      "matches": 966,
-      "latest_match": "2026-12-06",
-      "semantic_sha256": "3c081fdf3e0ed1e5be05733da816d3f1933d415445e345efc3d607bc2583ad31"
+      "matches": 970,
+      "latest_match": "2026-12-10",
+      "semantic_sha256": "5fb207187117196e1a634e7c48417a981df9b5c9fa5c4685f41476c06d28386e"
     },
     "games/333/ratings.json": {
       "sha256": "b637a976be9aa72e8c5015c86a1a38e8042696aa4ed006939a5da574c3c2cf38",
@@ -428,12 +428,12 @@
       "semantic_sha256": "0bc2d90c8b8d962b0706d596ba0af6d49107d03a621dd01533af16098bdfd9b8"
     },
     "games/339/ratings.json": {
-      "sha256": "292e2ffeaf297d94e25ba1478519506d6caa1500bd7ba46aa27de430304b7840",
-      "bytes": 4879,
+      "sha256": "1f30b9b8e6e6a2291edd7890c817104dc7c4b6a4ee583384faeff1396e94ecfa",
+      "bytes": 4863,
       "teams": 39,
-      "matches": 58,
-      "latest_match": "2026-12-06",
-      "semantic_sha256": "6cea08a2e2f63f26ac5ff18135e4cbd726da227a6fda1d8bd9e3745e0b8c1b37"
+      "matches": 59,
+      "latest_match": "2026-12-10",
+      "semantic_sha256": "1f75605c4346476c5012ba9994ad122e180b4cf956ee4ebb3a9dddeb4e4fba4e"
     },
     "games/344/ratings.json": {
       "sha256": "217b4e78f6114bcb851fb99264d5a0db33ef17fd6ecc2a27b7493c2777ddeff1",
@@ -492,12 +492,12 @@
       "semantic_sha256": "ca3ad7f9dee2ce1020d0293ae0b37bd57eea408c1f68c7abf571b818403af194"
     },
     "games/389/ratings.json": {
-      "sha256": "d474d8ecf74b1ecbae2a123d4e6913b4ab2e1b693468d752091733b8043f08e6",
-      "bytes": 3979,
+      "sha256": "ef7a6e8ef03ed87f8b8681247585557e6075574cbabd53980295ee24f6c49d1e",
+      "bytes": 3978,
       "teams": 32,
-      "matches": 85,
-      "latest_match": "2026-12-06",
-      "semantic_sha256": "ac072cd2b6f635e6780cf68d7d47cdd545361a68513f134beb6052e18df0aafa"
+      "matches": 87,
+      "latest_match": "2026-12-10",
+      "semantic_sha256": "c8b29a109a0eae8fc4ffb23f971ec085bb7698d5114f211fef557ab4c6c5e2f3"
     },
     "games/39/corners_ratings.json": {
       "sha256": "5fdcec786f23b6d1bc1b8b4d80ea046a5f924cc74dd0f924eb2ffaae81ca71c3",
@@ -524,20 +524,20 @@
       "bytes": 3731
     },
     "games/40/ratings.json": {
-      "sha256": "b4633c2179a770ae24aedaaa820b0743b1d1998218ce9e130152dfa049d33a63",
-      "bytes": 7354,
+      "sha256": "7adf057cb3e4e05f9ee9167c08bc93b7a86b2468f32ce68de11a07ea68d20b25",
+      "bytes": 7290,
       "teams": 59,
-      "matches": 153,
-      "latest_match": "2026-12-08",
-      "semantic_sha256": "3364ff27f1f0fb4cc731f91759fadc91da023e90386ac1738f77a41d6c67f683"
+      "matches": 157,
+      "latest_match": "2026-12-09",
+      "semantic_sha256": "2af484abf948a091eb860d7c34605fec3c53a65a9e64ad6c20542a2c356f0cc4"
     },
     "games/41/ratings.json": {
-      "sha256": "b227af0c045f99cf9385967a1f68bb92c67853c394804e1cb5cc12270d280a24",
-      "bytes": 8551,
+      "sha256": "fcf4d19c144cab2909a6ab50d031382fa8cb279bf1e9d37e947f8ef724544ae4",
+      "bytes": 8550,
       "teams": 70,
-      "matches": 133,
-      "latest_match": "2026-12-05",
-      "semantic_sha256": "d3db0ce337a8e3357c9e3beac1014d8944210d5fc553634d02ab42d3fd9a8e3a"
+      "matches": 134,
+      "latest_match": "2026-12-10",
+      "semantic_sha256": "21682c62621b8fdeaa62e6e8d1f71b2b38590c6d58d2bad34839155bc908fb93"
     },
     "games/61/corners_ratings.json": {
       "sha256": "8d574f00196a0b2c572255147bdcde4c5659b673b690f4598fa4385fdb0989bc",
@@ -664,24 +664,24 @@
       "semantic_sha256": "4b2f9c0004a13e13960d972faeadd058d2f6f56c15e9139d1002f165754a983c"
     },
     "games/_clubpool/ratings.json": {
-      "sha256": "74c3ae0ec73dcb980e4d1ed051d09f5a6d2c29a26fc533a4b27a64cc5e07d4fc",
-      "bytes": 546000,
+      "sha256": "e27b33de05bd3f650c562f4721b687db411234577f6a8f0a4e3b2824dc5c5015",
+      "bytes": 546335,
       "teams": 4495,
-      "matches": 127541,
-      "latest_match": "2026-12-08",
-      "semantic_sha256": "437593614e00701d9140fca310077906cfe54ab5751be8b135d72d4788413402"
+      "matches": 127616,
+      "latest_match": "2026-12-10",
+      "semantic_sha256": "0732e04715f1ff932d7be0a6d32863a0f5da51f76362fc9e9f66f572c675cf28"
     },
     "games/_natpool/ratings.json": {
-      "sha256": "2a0bb590033184169461b25301ba9dab4ba9ea58ff758f427900f5e8859a9447",
-      "bytes": 63211,
+      "sha256": "ce0c7d0f5628c82c8c62b78f8102e487c2fd15797565b5bb60c07a6bea7d0f6e",
+      "bytes": 62834,
       "teams": 548,
-      "matches": 3165,
-      "latest_match": "2026-11-17",
-      "semantic_sha256": "ad3e2f14ac619520ce0d2a18e87570c889a39d182aca03ef5815fe977ed8df54"
+      "matches": 3166,
+      "latest_match": "2026-12-09",
+      "semantic_sha256": "bc32e293bdaf176d17e6312abe5133cb9757388d66b4a93bc726983b57f67649"
     },
     "refresh-state.json": {
-      "sha256": "50f82380da943c3739f7b8417f1d178a0f86c6d79f5bbeb99ff2807ac1396215",
-      "bytes": 16608
+      "sha256": "520b7e19b3f6dda1dcbea1b293f17b614ae6f0514a79c6f3b596dd9312791629",
+      "bytes": 16613
     }
   }
 }
