@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-12T00:37:25.252643+00:00",
+ "checked_at": "2026-12-12T23:12:28.232088+00:00",
  "checked_through": "2026-12-11",
  "competitions": {
   "242": {
@@ -63,7 +63,7 @@
    "slug": "col.1",
    "checked_through": "2026-12-11",
    "last_rating_match": "2026-12-10",
-   "source_matches_in_batch": 2
+   "source_matches_in_batch": 0
   },
   "129": {
    "latest_source_match": "2026-12-07",
@@ -279,7 +279,7 @@
    "slug": "gua.1",
    "checked_through": "2026-12-11",
    "last_rating_match": "2026-12-10",
-   "source_matches_in_batch": 1
+   "source_matches_in_batch": 0
   },
   "339": {
    "latest_source_match": "2026-12-11",
@@ -288,7 +288,7 @@
    "slug": "hon.1",
    "checked_through": "2026-12-11",
    "last_rating_match": "2026-12-11",
-   "source_matches_in_batch": 2
+   "source_matches_in_batch": 1
   },
   "162": {
    "latest_source_match": "2026-12-11",
@@ -297,7 +297,7 @@
    "slug": "crc.1",
    "checked_through": "2026-12-11",
    "last_rating_match": "2026-12-11",
-   "source_matches_in_batch": 2
+   "source_matches_in_batch": 1
   },
   "73": {
    "latest_source_match": "2026-12-06",
@@ -342,7 +342,7 @@
    "slug": "eng.3",
    "checked_through": "2026-12-11",
    "last_rating_match": "2026-12-10",
-   "source_matches_in_batch": 1
+   "source_matches_in_batch": 0
   },
   "179": {
    "latest_source_match": "2026-12-07",
@@ -495,7 +495,7 @@
    "slug": "ksa.1",
    "checked_through": "2026-12-11",
    "last_rating_match": "2026-12-11",
-   "source_matches_in_batch": 6
+   "source_matches_in_batch": 3
   },
   "2": {
    "latest_source_match": "2026-12-09",
@@ -513,7 +513,7 @@
    "slug": "uefa.europa",
    "checked_through": "2026-12-11",
    "last_rating_match": "2026-12-11",
-   "source_matches_in_batch": 18
+   "source_matches_in_batch": 0
   },
   "143": {
    "latest_source_match": "2026-12-03",
@@ -531,7 +531,7 @@
    "slug": "uefa.europa.conf",
    "checked_through": "2026-12-11",
    "last_rating_match": "2026-12-11",
-   "source_matches_in_batch": 18
+   "source_matches_in_batch": 0
   },
   "525": {
    "latest_source_match": "2026-11-19",
@@ -594,7 +594,7 @@
    "slug": "ind.1",
    "checked_through": "2026-12-11",
    "last_rating_match": "2026-12-10",
-   "source_matches_in_batch": 2
+   "source_matches_in_batch": 0
   },
   "880": {
    "latest_source_match": "2026-12-05",
