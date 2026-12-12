@@ -1,6 +1,6 @@
 {
- "mu": 0.27782,
- "hfa": 0.25709,
+ "mu": 0.27633,
+ "hfa": 0.25369,
  "teams": {
   "Municipal Liberia": {
    "atk": -0.02579,
@@ -43,12 +43,12 @@
    "gp": 154
   },
   "Sporting San Jose": {
-   "atk": 0.06619,
-   "dfn": 0.12102,
+   "atk": 0.01524,
+   "dfn": 0.1592,
    "w": 52,
-   "d": 31,
+   "d": 32,
    "l": 58,
-   "gp": 141
+   "gp": 142
   },
   "Santos DE Guapiles": {
    "atk": -0.10922,
@@ -171,16 +171,16 @@
    "gp": 10
   },
   "Cartaginés": {
-   "atk": 0.08422,
-   "dfn": 0.07146,
+   "atk": 0.04604,
+   "dfn": 0.12241,
    "w": 6,
-   "d": 1,
+   "d": 2,
    "l": 3,
-   "gp": 10
+   "gp": 11
   }
  },
- "last_date": "2026-12-10",
- "updated_from": 51,
+ "last_date": "2026-12-11",
+ "updated_from": 52,
  "espn_team_names": {
   "7234": "Perez Zeledon",
   "20705": "Sporting San Jose",
@@ -194,6 +194,6 @@
   "7239": "Cartaginés"
  },
  "applied_on_last_date": [
-  "401915251"
+  "401915249"
  ]
 }

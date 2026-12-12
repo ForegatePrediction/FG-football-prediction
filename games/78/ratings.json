@@ -1,6 +1,6 @@
 {
- "mu": 0.29638,
- "hfa": 0.24356,
+ "mu": 0.29723,
+ "hfa": 0.24264,
  "teams": {
   "Bayern Munich": {
    "atk": 0.53439,
@@ -11,12 +11,12 @@
    "gp": 315
   },
   "Hamburger SV": {
-   "atk": -0.2377,
-   "dfn": 0.01639,
+   "atk": -0.25152,
+   "dfn": -0.04822,
    "w": 44,
    "d": 35,
-   "l": 73,
-   "gp": 152
+   "l": 74,
+   "gp": 153
   },
   "Bayer Leverkusen": {
    "atk": 0.46704,
@@ -107,12 +107,12 @@
    "gp": 354
   },
   "FC Schalke 04": {
-   "atk": -0.44691,
-   "dfn": -0.0766,
-   "w": 72,
+   "atk": -0.3823,
+   "dfn": -0.06278,
+   "w": 73,
    "d": 68,
    "l": 110,
-   "gp": 250
+   "gp": 251
   },
   "VfB Stuttgart": {
    "atk": 0.29304,
@@ -283,8 +283,8 @@
    "gp": 14
   }
  },
- "last_date": "2026-12-06",
- "updated_from": 81,
+ "last_date": "2026-12-11",
+ "updated_from": 82,
  "espn_team_names": {
   "132": "Bayern Munich",
   "598": "Union Berlin",
@@ -306,7 +306,6 @@
   "7911": "1899 Hoffenheim"
  },
  "applied_on_last_date": [
-  "401884710",
-  "401884711"
+  "401884704"
  ]
 }

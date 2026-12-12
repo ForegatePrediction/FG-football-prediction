@@ -1,6 +1,6 @@
 {
- "mu": 0.2979,
- "hfa": 0.19007,
+ "mu": 0.29875,
+ "hfa": 0.18777,
  "teams": {
   "Rapid Vienna": {
    "atk": 0.48113,
@@ -99,12 +99,12 @@
    "gp": 32
   },
   "TSV Hartberg": {
-   "atk": 0.09307,
-   "dfn": 0.16811,
-   "w": 90,
+   "atk": 0.17876,
+   "dfn": 0.20267,
+   "w": 91,
    "d": 76,
    "l": 111,
-   "gp": 277
+   "gp": 278
   },
   "WSG Wattens": {
    "atk": -0.03468,
@@ -123,12 +123,12 @@
    "gp": 130
   },
   "Austria Lustenau": {
-   "atk": -0.17823,
-   "dfn": -0.37159,
+   "atk": -0.21279,
+   "dfn": -0.45728,
    "w": 19,
    "d": 22,
-   "l": 40,
-   "gp": 81
+   "l": 41,
+   "gp": 82
   },
   "FC BW Linz": {
    "atk": -0.04088,
@@ -195,8 +195,8 @@
    "gp": 9
   }
  },
- "last_date": "2026-12-06",
- "updated_from": 54,
+ "last_date": "2026-12-11",
+ "updated_from": 55,
  "espn_team_names": {
   "519": "Rapid Vienna",
   "18794": "WSG Swarovski Tirol",
@@ -212,8 +212,6 @@
   "3746": "SK Sturm Graz"
  },
  "applied_on_last_date": [
-  "401881733",
-  "401881734",
-  "401881737"
+  "401881726"
  ]
 }

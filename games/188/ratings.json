@@ -1,6 +1,6 @@
 {
- "mu": 0.29894,
- "hfa": 0.15415,
+ "mu": 0.2971,
+ "hfa": 0.14785,
  "teams": {
   "Brisbane Roar FC": {
    "atk": -0.0362,
@@ -19,12 +19,12 @@
    "gp": 282
   },
   "Perth Glory FC": {
-   "atk": 0.09772,
-   "dfn": 0.30621,
+   "atk": 0.04534,
+   "dfn": 0.30577,
    "w": 41,
    "d": 18,
-   "l": 30,
-   "gp": 89
+   "l": 31,
+   "gp": 90
   },
   "Central Coast Mariners FC": {
    "atk": -0.24159,
@@ -171,32 +171,32 @@
    "gp": 6
   },
   "Melbourne City FC": {
-   "atk": -0.00665,
-   "dfn": -0.01029,
-   "w": 2,
+   "atk": -0.00621,
+   "dfn": 0.04209,
+   "w": 3,
    "d": 1,
    "l": 2,
-   "gp": 5
-  },
-  "Macarthur FC": {
-   "atk": -0.03954,
-   "dfn": 0.11788,
-   "w": 3,
-   "d": 2,
-   "l": 1,
    "gp": 6
   },
+  "Macarthur FC": {
+   "atk": -0.05569,
+   "dfn": 0.16004,
+   "w": 4,
+   "d": 2,
+   "l": 1,
+   "gp": 7
+  },
   "Adelaide United FC": {
-   "atk": 0.00495,
-   "dfn": -0.17133,
+   "atk": -0.03721,
+   "dfn": -0.15518,
    "w": 0,
    "d": 1,
-   "l": 4,
-   "gp": 5
+   "l": 5,
+   "gp": 6
   }
  },
- "updated_from": 1582,
- "last_date": "2026-12-06",
+ "updated_from": 1584,
+ "last_date": "2026-12-11",
  "espn_team_names": {
   "5327": "Sydney FC",
   "13696": "Western Sydney Wanderers FC",
@@ -212,7 +212,7 @@
   "5321": "Adelaide United FC"
  },
  "applied_on_last_date": [
-  "401892129",
-  "401892131"
+  "401892127",
+  "401892128"
  ]
 }
