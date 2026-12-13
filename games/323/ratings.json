@@ -1,6 +1,6 @@
 {
- "mu": 0.28246,
- "hfa": 0.11994,
+ "mu": 0.2832,
+ "hfa": 0.11792,
  "teams": {
   "ATK": {
    "atk": 0.11401,
@@ -131,12 +131,12 @@
    "gp": 37
   },
   "Inter Kashi": {
-   "atk": -0.26171,
-   "dfn": -0.13925,
+   "atk": -0.29208,
+   "dfn": -0.21373,
    "w": 3,
    "d": 6,
-   "l": 11,
-   "gp": 20
+   "l": 12,
+   "gp": 21
   },
   "SC Delhi": {
    "atk": -0.12216,
@@ -211,12 +211,12 @@
    "gp": 7
   },
   "NorthEast United FC": {
-   "atk": -0.0048,
-   "dfn": 0.12847,
-   "w": 4,
+   "atk": 0.06968,
+   "dfn": 0.15884,
+   "w": 5,
    "d": 3,
    "l": 2,
-   "gp": 9
+   "gp": 10
   },
   "Mohun Bagan Super Giant": {
    "atk": 0.00102,
@@ -251,8 +251,8 @@
    "gp": 6
   }
  },
- "updated_from": 970,
- "last_date": "2026-12-10",
+ "updated_from": 971,
+ "last_date": "2026-12-12",
  "espn_team_names": {
   "18851": "Bengaluru FC",
   "131703": "Sporting Club Delhi",
@@ -269,7 +269,6 @@
   "8897": "East Bengal FC"
  },
  "applied_on_last_date": [
-  "401925392",
-  "401925393"
+  "401925391"
  ]
 }
