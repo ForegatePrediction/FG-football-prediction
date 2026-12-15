@@ -1,6 +1,6 @@
 {
- "mu": 0.14051,
- "hfa": 0.35299,
+ "mu": 0.14054,
+ "hfa": 0.35286,
  "teams": {
   "All Boys": {
    "atk": -0.46983,
@@ -211,12 +211,12 @@
    "gp": 149
   },
   "Deportivo Madryn": {
-   "atk": 0.15902,
-   "dfn": 0.3555,
+   "atk": 0.16244,
+   "dfn": 0.3574,
    "w": 64,
-   "d": 53,
+   "d": 54,
    "l": 37,
-   "gp": 154
+   "gp": 155
   },
   "Chacarita Juniors": {
    "atk": -0.23907,
@@ -323,12 +323,12 @@
    "gp": 72
   },
   "Colon Santa Fe": {
-   "atk": -0.07657,
-   "dfn": 0.42056,
+   "atk": -0.07847,
+   "dfn": 0.41714,
    "w": 44,
-   "d": 30,
+   "d": 31,
    "l": 40,
-   "gp": 114
+   "gp": 115
   },
   "Gimnasia Y Tiro": {
    "atk": -0.06864,
@@ -459,8 +459,8 @@
    "gp": 7
   }
  },
- "last_date": "2026-12-07",
- "updated_from": 145,
+ "last_date": "2026-12-13",
+ "updated_from": 146,
  "espn_team_names": {
   "10145": "Acassuso",
   "11990": "Mitre (Santiago del Estero)",
@@ -500,6 +500,6 @@
   "10374": "Patronato"
  },
  "applied_on_last_date": [
-  "401937353"
+  "401938870"
  ]
 }
