@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-16T02:59:30.934118+00:00",
+ "checked_at": "2026-12-16T18:06:41.695067+00:00",
  "checked_through": "2026-12-15",
  "competitions": {
   "242": {
@@ -108,7 +108,7 @@
    "slug": "esp.2",
    "checked_through": "2026-12-15",
    "last_rating_match": "2026-12-14",
-   "source_matches_in_batch": 1
+   "source_matches_in_batch": 0
   },
   "253": {
    "latest_source_match": "2026-12-13",
@@ -279,7 +279,7 @@
    "slug": "gua.1",
    "checked_through": "2026-12-15",
    "last_rating_match": "2026-12-14",
-   "source_matches_in_batch": 1
+   "source_matches_in_batch": 0
   },
   "339": {
    "latest_source_match": "2026-12-13",
@@ -378,7 +378,7 @@
    "slug": "tur.1",
    "checked_through": "2026-12-15",
    "last_rating_match": "2026-12-14",
-   "source_matches_in_batch": 1
+   "source_matches_in_batch": 0
   },
   "40": {
    "latest_source_match": "2026-12-13",
@@ -396,7 +396,7 @@
    "slug": "por.1",
    "checked_through": "2026-12-15",
    "last_rating_match": "2026-12-14",
-   "source_matches_in_batch": 1
+   "source_matches_in_batch": 0
   },
   "62": {
    "latest_source_match": "2026-12-14",
@@ -405,7 +405,7 @@
    "slug": "fra.2",
    "checked_through": "2026-12-15",
    "last_rating_match": "2026-12-14",
-   "source_matches_in_batch": 1
+   "source_matches_in_batch": 0
   },
   "288": {
    "latest_source_match": "2026-12-15",
@@ -450,7 +450,7 @@
    "slug": "esp.1",
    "checked_through": "2026-12-15",
    "last_rating_match": "2026-12-14",
-   "source_matches_in_batch": 1
+   "source_matches_in_batch": 0
   },
   "61": {
    "latest_source_match": "2026-12-13",
@@ -468,7 +468,7 @@
    "slug": "eng.1",
    "checked_through": "2026-12-15",
    "last_rating_match": "2026-12-14",
-   "source_matches_in_batch": 1
+   "source_matches_in_batch": 0
   },
   "78": {
    "latest_source_match": "2026-12-13",
@@ -486,7 +486,7 @@
    "slug": "ita.1",
    "checked_through": "2026-12-15",
    "last_rating_match": "2026-12-14",
-   "source_matches_in_batch": 2
+   "source_matches_in_batch": 0
   },
   "307": {
    "latest_source_match": "2026-12-15",
@@ -594,7 +594,7 @@
    "slug": "ind.1",
    "checked_through": "2026-12-15",
    "last_rating_match": "2026-12-14",
-   "source_matches_in_batch": 1
+   "source_matches_in_batch": 0
   },
   "880": {
    "latest_source_match": "2026-12-05",
