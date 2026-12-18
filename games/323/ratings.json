@@ -1,6 +1,6 @@
 {
- "mu": 0.28018,
- "hfa": 0.11038,
+ "mu": 0.28244,
+ "hfa": 0.11489,
  "teams": {
   "ATK": {
    "atk": 0.11401,
@@ -155,12 +155,12 @@
    "gp": 13
   },
   "Bengaluru FC": {
-   "atk": 0.08747,
-   "dfn": 0.1354,
+   "atk": 0.12853,
+   "dfn": 0.08528,
    "w": 6,
-   "d": 1,
+   "d": 2,
    "l": 0,
-   "gp": 7
+   "gp": 8
   },
   "Sporting Club Delhi": {
    "atk": 0.06535,
@@ -203,12 +203,12 @@
    "gp": 9
   },
   "Mumbai City FC": {
-   "atk": -0.19137,
-   "dfn": -0.06085,
+   "atk": -0.16472,
+   "dfn": -0.07862,
    "w": 0,
-   "d": 2,
+   "d": 3,
    "l": 6,
-   "gp": 8
+   "gp": 9
   },
   "NorthEast United FC": {
    "atk": 0.06968,
@@ -219,12 +219,12 @@
    "gp": 10
   },
   "Mohun Bagan Super Giant": {
-   "atk": 0.00102,
-   "dfn": 0.09327,
+   "atk": 0.01879,
+   "dfn": 0.06662,
    "w": 6,
-   "d": 1,
+   "d": 2,
    "l": 2,
-   "gp": 9
+   "gp": 10
   },
   "Punjab FC": {
    "atk": -0.05776,
@@ -243,16 +243,16 @@
    "gp": 7
   },
   "East Bengal FC": {
-   "atk": 0.13906,
-   "dfn": -0.00878,
+   "atk": 0.18918,
+   "dfn": -0.04984,
    "w": 3,
-   "d": 1,
+   "d": 2,
    "l": 3,
-   "gp": 7
+   "gp": 8
   }
  },
- "updated_from": 976,
- "last_date": "2026-12-16",
+ "updated_from": 978,
+ "last_date": "2026-12-17",
  "espn_team_names": {
   "18851": "Bengaluru FC",
   "131703": "Sporting Club Delhi",
@@ -269,7 +269,7 @@
   "8897": "East Bengal FC"
  },
  "applied_on_last_date": [
-  "401925386",
-  "401925387"
+  "401925384",
+  "401925385"
  ]
 }
