@@ -1,6 +1,6 @@
 {
- "mu": 0.24905,
- "hfa": 0.19187,
+ "mu": 0.24856,
+ "hfa": 0.19195,
  "teams": {
   "Bolton": {
    "atk": 0.25421,
@@ -339,12 +339,12 @@
    "gp": 46
   },
   "Cambridge United": {
-   "atk": -0.09613,
-   "dfn": -0.0883,
-   "w": 56,
+   "atk": -0.09487,
+   "dfn": -0.05761,
+   "w": 57,
    "d": 49,
    "l": 97,
-   "gp": 202
+   "gp": 203
   },
   "Sheffield Wednesday": {
    "atk": 0.09186,
@@ -411,12 +411,12 @@
    "gp": 157
   },
   "Stevenage": {
-   "atk": -0.31456,
-   "dfn": 0.38777,
+   "atk": -0.34525,
+   "dfn": 0.38651,
    "w": 60,
    "d": 45,
-   "l": 52,
-   "gp": 157
+   "l": 53,
+   "gp": 158
   },
   "Reading": {
    "atk": 0.19617,
@@ -563,8 +563,8 @@
    "gp": 13
   }
  },
- "last_date": "2026-12-15",
- "updated_from": 148,
+ "last_date": "2026-12-18",
+ "updated_from": 149,
  "espn_team_names": {
   "3802": "AFC Wimbledon",
   "390": "Milton Keynes Dons",
@@ -592,8 +592,6 @@
   "307": "Plymouth Argyle"
  },
  "applied_on_last_date": [
-  "401880818",
-  "401880825",
-  "401880836"
+  "401880057"
  ]
 }
