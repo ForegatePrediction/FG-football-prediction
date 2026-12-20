@@ -1,22 +1,22 @@
 {
- "mu": 0.29628,
- "hfa": 0.13907,
+ "mu": 0.29529,
+ "hfa": 0.13215,
  "teams": {
   "Brisbane Roar FC": {
-   "atk": -0.08046,
-   "dfn": -0.28115,
+   "atk": -0.12603,
+   "dfn": -0.31419,
    "w": 29,
    "d": 22,
-   "l": 38,
-   "gp": 89
+   "l": 39,
+   "gp": 90
   },
   "Melbourne Victory": {
-   "atk": 0.06431,
-   "dfn": 0.15492,
+   "atk": 0.02304,
+   "dfn": 0.19423,
    "w": 115,
-   "d": 68,
+   "d": 69,
    "l": 100,
-   "gp": 283
+   "gp": 284
   },
   "Perth Glory FC": {
    "atk": 0.04841,
@@ -35,12 +35,12 @@
    "gp": 88
   },
   "Wellington Phoenix": {
-   "atk": 0.02485,
-   "dfn": 0.03218,
+   "atk": 0.00587,
+   "dfn": -0.02029,
    "w": 102,
    "d": 65,
-   "l": 109,
-   "gp": 276
+   "l": 110,
+   "gp": 277
   },
   "Melbourne City": {
    "atk": -0.03735,
@@ -155,28 +155,28 @@
    "gp": 57
   },
   "Western Sydney Wanderers FC": {
-   "atk": 0.06315,
-   "dfn": -0.06396,
+   "atk": 0.09619,
+   "dfn": -0.01839,
+   "w": 4,
+   "d": 2,
+   "l": 2,
+   "gp": 8
+  },
+  "Auckland FC": {
+   "atk": 0.0124,
+   "dfn": -0.01105,
+   "w": 3,
+   "d": 3,
+   "l": 2,
+   "gp": 8
+  },
+  "Melbourne City FC": {
+   "atk": -0.04552,
+   "dfn": 0.08336,
    "w": 3,
    "d": 2,
    "l": 2,
    "gp": 7
-  },
-  "Auckland FC": {
-   "atk": -0.04007,
-   "dfn": -0.03003,
-   "w": 2,
-   "d": 3,
-   "l": 2,
-   "gp": 7
-  },
-  "Melbourne City FC": {
-   "atk": -0.00621,
-   "dfn": 0.04209,
-   "w": 3,
-   "d": 1,
-   "l": 2,
-   "gp": 6
   },
   "Macarthur FC": {
    "atk": -0.05569,
@@ -195,8 +195,8 @@
    "gp": 7
   }
  },
- "updated_from": 1590,
- "last_date": "2026-12-18",
+ "updated_from": 1593,
+ "last_date": "2026-12-19",
  "espn_team_names": {
   "5327": "Sydney FC",
   "13696": "Western Sydney Wanderers FC",
@@ -212,6 +212,8 @@
   "5321": "Adelaide United FC"
  },
  "applied_on_last_date": [
-  "401892122"
+  "401892119",
+  "401892120",
+  "401892121"
  ]
 }

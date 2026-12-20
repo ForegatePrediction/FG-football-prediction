@@ -1,6 +1,6 @@
 {
- "mu": 0.29705,
- "hfa": 0.26439,
+ "mu": 0.29611,
+ "hfa": 0.2623,
  "teams": {
   "Nashville SC": {
    "atk": 0.06053,
@@ -59,12 +59,12 @@
    "gp": 144
   },
   "New England Revolution": {
-   "atk": -0.0352,
-   "dfn": 0.18123,
+   "atk": -0.06011,
+   "dfn": 0.21263,
    "w": 53,
    "d": 26,
-   "l": 61,
-   "gp": 140
+   "l": 62,
+   "gp": 141
   },
   "DC United": {
    "atk": -0.39689,
@@ -163,12 +163,12 @@
    "gp": 147
   },
   "Vancouver Whitecaps": {
-   "atk": 0.33602,
-   "dfn": 0.44769,
-   "w": 70,
+   "atk": 0.30462,
+   "dfn": 0.4726,
+   "w": 71,
    "d": 36,
    "l": 42,
-   "gp": 148
+   "gp": 149
   },
   "Real Salt Lake": {
    "atk": -0.09251,
@@ -243,8 +243,8 @@
    "gp": 72
   }
  },
- "last_date": "2026-12-13",
- "updated_from": 163,
+ "last_date": "2026-12-19",
+ "updated_from": 164,
  "espn_team_names": {
   "17606": "New York City FC",
   "190": "New York Red Bulls",
@@ -278,6 +278,6 @@
   "22529": "San Diego"
  },
  "applied_on_last_date": [
-  "401938810"
+  "401938809"
  ]
 }
