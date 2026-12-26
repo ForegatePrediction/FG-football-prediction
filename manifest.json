@@ -3,8 +3,8 @@
   "engine": "football",
   "channel": "github",
   "kind": "refresh",
-  "generation": "20261225T145330Z-ff238fcca3c8",
-  "created_at": "2026-12-25T14:53:30.851966+00:00",
+  "generation": "20261226T141703Z-b8a5b5ff8166",
+  "created_at": "2026-12-26T14:17:03.624533+00:00",
   "code_revision": "3844199f12c5cb6a04416b64d1b030ff47dc93bf",
   "files": {
     "games/103/ratings.json": {
@@ -680,7 +680,7 @@
       "semantic_sha256": "cd660cfa00fc649f47363018779131cefd867843a0e7dac0736cef01fcfccd50"
     },
     "refresh-state.json": {
-      "sha256": "b65086232f99e9da36699f46d0fe4ff8fd9f7b37dc67ab5317562bd4fd5e4110",
+      "sha256": "e8fab0f4a4dc0d60b81e895182f1c933d5e23484e9265d1d415a8743f9c2dd1e",
       "bytes": 16608
     }
   }
